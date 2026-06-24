@@ -21,5 +21,6 @@ from customers import views
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("api/customers/", views.customers, name='customers')
+    path("api/customers/", views.customers, name='customers'), # second parameter is what we return when someone access the path
+    path("api/customers/<int:id>/", views.customer, name='customer')
 ]
